@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Privacy Manager</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Privacy Manager</h2>
+
+    <div class="row">
+      <button id="btnCookiesLoad">Load Cookies</button>
+      <button id="btnCookiesClearAll" class="danger">🗑 Clear All</button>
+    </div>
+
+    <div class="row">
+      <button id="btnConsent">Consent</button>
+      <button id="btnFingerprint">Fingerprint</button>
+    </div>
+
+    <div class="row">
+      <button id="btnTrackers">Trackers</button>
+      <button id="btnGeo">Geo-Law</button>
+    </div>
+
+    <div class="row input-row">
+      <input id="hibpEmail" placeholder="Enter email for breach check" />
+      <input id="hibpKey" placeholder="HIBP API key (optional)" />
+      <button id="btnBreach" class="primary">🔍 Check</button>
+    </div>
+
+    <h3> Output</h3>
+    <pre id="output" class="output">Press a button to run</pre>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
